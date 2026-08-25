@@ -60,8 +60,8 @@ _使用 API 轻松生成个性化的 Minecraft 头像_
 
 收录顺序按时间排列，以下为收录的 API 列表：
 
-- https://x.xzt.plus/ 提供者 [LoosePrince](https://github.com/LoosePrince)
-- https://mccag.oyne.cn/ 提供者 [Krismile0615](https://github.com/Krismile0615)
+- （疑似失效）https://x.xzt.plus/ 提供者 [LoosePrince](https://github.com/LoosePrince)
+- （疑似失效）https://mccag.oyne.cn/ 提供者 [Krismile0615](https://github.com/Krismile0615)
 
 > [!WARNING]
 > 这些 API 由贡献者提供，作者无法保证其稳定性，并且若存在恶意攻击行为均与作者无关。
